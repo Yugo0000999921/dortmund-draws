@@ -1,0 +1,8 @@
+analysis,caliper,n_draw,n_loss,n_contributing_seasons,estimate,ci_low,ci_high,unit,ci_method,seed,reps,valid_reps
+draw_ols_slope,,40,0,7,3.329951074,-1.145236184,7.805138332,pp per point,HC3 t,,0,0
+draw_ols_slope,,40,0,7,3.329951074,0.0664390777,9.256846173,pp per point,season bootstrap percentile,20261128,10000,10000
+raw_draw_minus_loss,,40,56,7,0.4016020701,-0.308951783,1.065351541,pp,season bootstrap percentile,20261128,10000,10000
+matched_draw_minus_loss,0.1,25,25,7,0.710453242,-0.6486772931,1.720292027,pp,season bootstrap percentile,20261128,10000,10000
+matched_prior_draw_minus_loss,0.1,25,25,7,0.7963567063,0.2120749354,1.604683061,pp,season bootstrap percentile,20261128,10000,10000
+matched_draw_minus_loss,0.05,11,11,7,1.39605744,0.623533299,2.595512827,pp,season bootstrap percentile,20261128,10000,9994
+matched_draw_minus_loss,0.15,27,27,7,0.6098134396,-0.6299776837,1.492447974,pp,season bootstrap percentile,20261128,10000,10000

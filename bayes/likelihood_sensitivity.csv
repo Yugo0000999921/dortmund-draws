@@ -1,0 +1,5 @@
+contrast,seasons,pairs,prior_weight_seasons,prior_scale_pp,likelihood,df,posterior_mean_pp,credible_low_pp,credible_high_pp,probability_mean_above_zero
+W-L,7,38,1,3,normal,,3.025803037,1.498335415,4.553270658,0.9994318456
+W-L,7,38,1,3,student_t,4,3.31688079,1.885569247,4.65641008,0.9998758538
+D-L,7,25,1,3,normal,,0.5576156483,-0.9107949182,2.026026215,0.7894753312
+D-L,7,25,1,3,student_t,4,1.025027077,-0.1264856037,2.033774494,0.9638183978
