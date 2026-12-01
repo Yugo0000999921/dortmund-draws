@@ -26,3 +26,4 @@
 /figures/*
 !/figures/draw_expectation_fit.png
 !/figures/draw_loss_estimates.png
+!/figures/causal_dag.png
